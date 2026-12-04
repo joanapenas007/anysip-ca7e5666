@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## anysip
+- The whole app is one client-only experience in src/components/anysip/AnysipApp.tsx with in-memory screen state, rendered from src/routes/index.tsx inside <ClientOnly>; kept to preserve the intro gate and transitions.
+- Static images live in public/images and public/assets; reference them by root path.
